@@ -1,4 +1,4 @@
-The [Copernicus Marine Data Store](https://data.marine.copernicus.eu/products) has a really nice command line interface for downloading data. We just have a few convenience functions for making specific download tasks a little more streamlined.
+The [Copernicus Marine Data Store](https://data.marine.copernicus.eu/products) has a really nice `copernicusmarine` command line interface for downloading data. We just have a few convenience functions for making specific download tasks a little more streamlined.
 
 ## hindcast datasets
 
