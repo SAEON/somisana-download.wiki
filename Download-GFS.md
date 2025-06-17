@@ -3,7 +3,7 @@ We have a command line function for downloading 'GFS 0.25 Degree Hourly' analysi
 ```sh
 # download the GFS data
 cd /home/$USER/test_forecast/downloaded_data/GFS
-python $my_repo_dir/cli.py download_gfs_atm \
+python <your-code-dir>/somisana-download/cli.py download_gfs_atm \
                 --domain $extents \
                 --run_date  "${run_date}"\
                 --hdays $hdays \
