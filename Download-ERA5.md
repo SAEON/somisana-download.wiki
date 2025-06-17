@@ -8,6 +8,7 @@ cd <your-download-dir>/ERA5
 Edit the `era5_crocotools_param.py` file appropriately, and then download the data:
  
 ```sh
+conda activate download
 python ERA5_request.py
 ```
 
